@@ -1,0 +1,12 @@
+{
+  "name": "oci-orchestration-demo",
+  "version": "1.0.0",
+  "description": "Lightweight containerized web app with health checks and runtime metadata",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
